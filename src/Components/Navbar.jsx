@@ -1,4 +1,4 @@
-import Heading from './heading'
+import Heading from './Heading'
 import Point_upper from './Points_upper'
 const Navbar = () => {
 return (
